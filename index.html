@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta property="og:title" content="SILKWAY HOME — премиальная мебель, Астана">
+<meta property="og:image" content="qc37-0.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SILKWAY HOME — мебель</title>
+<meta name="claude:search" content="Демо-сайт мебельного магазина SILKWAY HOME в Астане: каталог кроватей, обеденных и журнальных столов, кухонных островов, стульев с фильтрами и карточками товаров. В карточке выбираются размер, цвет и обивка, а запрос цены уходит в WhatsApp. Светлый редакционный стиль с крупными фото интерьеров, как у премиальных мебельных брендов.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: тихая роскошь, редакционный каталог мебели, много воздуха
+   IDEA: печатный лукбук мебельной фабрики — разворот за разворотом
+   PICTURE: крупные интерьерные фото из каталогов, знак-нить SILKWAY
+   COLOUR+TYPE: слоновая кость, графит, камень, латунь · Cormorant Garamond + Manrope
+   LAYOUT: шапка, полноэкранный герой, сетки категорий и товаров, карточка с вариантами */
+:root{color-scheme:light dark;--bg:light-dark(#f4f2ed,#141513);--bg2:light-dark(#ebe7df,#1c1d1a);--ink:light-dark(#171816,#efebe3);--mute:light-dark(#6b675f,#a8a398);--line:light-dark(#d8d2c6,#34352f);--brass:light-dark(#9a7a45,#c9a66b);--card:light-dark(#fbfaf7,#1a1b18);--serif:"Cormorant Garamond",Georgia,serif;--sans:Manrope,system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,6vw,76px);letter-spacing:-.01em}h2{font-size:clamp(32px,4vw,48px)}h3{font-size:24px}
+a{color:inherit}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1320px;margin:0 auto;padding:0 max(4vw,16px)}.band{padding:clamp(48px,7vw,104px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);text-decoration:none;font-weight:500;font-size:15px;cursor:pointer;border-radius:0;transition:opacity .2s}
+.btn:hover{opacity:.85}.btn.ghost{background:transparent;color:var(--ink)}.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.muted{color:var(--mute)}.small{font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.demo{background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:6px 16px}
+.hd{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mk{width:46px;height:21px;background:var(--brass);-webkit-mask:url(logo-mark.png) center/contain no-repeat;mask:url(logo-mark.png) center/contain no-repeat}
+.wm{display:flex;flex-direction:column;align-items:center;gap:3px}
+.wm i{display:block;width:118px;height:19px;background:var(--ink);-webkit-mask:url(logo-word.png) center/contain no-repeat;mask:url(logo-word.png) center/contain no-repeat}
+.wm b{font-weight:500;font-size:9px;letter-spacing:.5em;padding-left:.5em;color:var(--brass)}
+.nav{display:flex;gap:26px;margin-left:auto}.nav a{text-decoration:none;font-size:15px;padding:6px 0;border-bottom:1px solid transparent}.nav a.on,.nav a:hover{border-color:var(--ink)}
+.icons{display:flex;gap:6px}.ic{position:relative;display:grid;place-items:center;width:44px;height:44px;border:0;background:none;cursor:pointer;text-decoration:none}
+.ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.4}.ic .n[hidden]{display:none}.ic .n{position:absolute;top:5px;right:3px;min-width:17px;height:17px;border-radius:9px;background:var(--brass);color:#fff;font-size:11px;display:grid;place-items:center;padding:0 4px}
+.burger{display:none}
+@media(max-width:900px){.nav{position:fixed;inset:72px 0 auto 0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(4vw,16px) 20px;transform:translateY(-140%);transition:transform .3s;z-index:-1}.nav.open{transform:none}.nav a{padding:14px 0;border-bottom:1px solid var(--line);font-size:18px}.burger{display:grid}.icons{margin-left:auto}}
+</style>
+<div class="demo">Демо-версия сайта · цены, сроки доставки и адрес шоурума уточняются</div>
+<header class="hd"><div class="wrap">
+  <a class="logo" href="#home" aria-label="SILKWAY HOME — на главную"><span class="mk"></span><span class="wm"><i></i><b>HOME</b></span></a>
+  <nav class="nav" id="nav">
+    <a href="#catalog" data-r="catalog">Каталог</a><a href="#showroom" data-r="showroom">Шоурум</a><a href="#designers" data-r="designers">Дизайнерам</a><a href="#about" data-r="about">О нас</a><a href="#contacts" data-r="contacts">Контакты</a>
+  </nav>
+  <div class="icons">
+    <a class="ic" href="#selection" aria-label="Избранное"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="n" id="favN" hidden>0</span></a>
+    <a class="ic" id="waTop" href="#" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .8a4 4 0 0 1-2.1-2.1l.8-1-1-2z"/></svg></a>
+    <button class="ic burger" id="burger" aria-label="Меню" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg></button>
+  </div>
+</div></header>
+
+<main id="app">
+
+<!-- HOME -->
+<section class="view" id="v-home">
+<style>
+.hero{position:relative;min-height:min(86vh,820px);display:grid;align-items:end;color:#f4f2ed;overflow:hidden;background:#2a2722}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:slow 18s ease-out both}
+@keyframes slow{from{transform:scale(1.06)}to{transform:none}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,14,12,.05) 30%,rgba(15,14,12,.72))}
+.hero .wrap{position:relative;z-index:1;padding-bottom:clamp(36px,6vw,80px);width:100%}
+.hero h1{max-width:13ch}.hero p{max-width:46ch;font-size:18px;margin:20px 0 28px;color:#e8e3d9}
+.hero .btn{background:#f4f2ed;color:#171816;border-color:#f4f2ed}.hero .btn.ghost{background:transparent;color:#f4f2ed}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin-top:36px}
+.cat{position:relative;display:block;text-decoration:none;background:var(--bg2);overflow:hidden;aspect-ratio:4/3}
+.cat img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.cat:hover img{transform:scale(1.04)}
+.cat span{position:absolute;left:0;right:0;bottom:0;padding:44px 20px 16px;background:linear-gradient(transparent,rgba(15,14,12,.7));color:#f4f2ed;font-family:var(--serif);font-size:26px;display:flex;justify-content:space-between;align-items:baseline}
+.cat small{font:13px var(--sans);opacity:.85}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.vals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;border-top:1px solid var(--line);padding-top:36px}
+.vals b{display:block;font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.1;margin-bottom:10px}
+.split{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,5vw,80px);align-items:center}
+.split.rev{grid-template-columns:1fr 1.25fr}.split.rev .ph{order:2}
+.ph{aspect-ratio:5/4;overflow:hidden;background:var(--bg2)}.ph img{width:100%;height:100%;object-fit:cover}
+.split p{max-width:44ch}
+.dark{background:#171816;color:#efebe3}.dark .muted{color:#a8a398}.dark .btn{background:#efebe3;color:#171816;border-color:#efebe3}
+.strip{display:flex;gap:clamp(12px,2vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-top:32px;scrollbar-width:thin}
+.strip>*{flex:0 0 clamp(240px,26vw,320px);scroll-snap-align:start}
+.arrows{display:flex;gap:8px}.arrows button{width:48px;height:48px;border:1px solid var(--line);background:none;cursor:pointer;font-size:20px}
+@media(max-width:900px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}.vals{grid-template-columns:repeat(2,minmax(0,1fr))}.split,.split.rev{grid-template-columns:minmax(0,1fr)}.split.rev .ph{order:0}}
+@media(max-width:560px){.cats{grid-template-columns:minmax(0,1fr)}.vals{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="hero">
+  <img src="f550-0.jpg" alt="Столовая с обеденным столом F550 и мягкими стульями">
+  <div class="wrap">
+    <h1>Мебель, которую выбирают для дома надолго</h1>
+    <p>Кровати, столы и мягкая мебель с фабрик-партнёров в Китае. Размер, цвет и обивку подберём под ваш интерьер. Шоурум в Астане.</p>
+    <div class="row"><a class="btn" href="#catalog">Смотреть каталог</a><a class="btn ghost" href="#showroom">Шоурум в Астане</a></div>
+  </div>
+</div>
+
+<div class="band"><div class="wrap">
+  <div class="head"><h2>Каталог</h2><a href="#catalog" class="muted">Все товары →</a></div>
+  <div class="cats" id="homeCats"></div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap vals">
+  <div><b>Напрямую с фабрик</b><span class="muted">Без посредников между фабрикой и вашим домом. Каждая модель — с артикулом фабрики.</span></div>
+  <div><b>Варианты под интерьер</b><span class="muted">У большинства моделей несколько размеров и отделок. Обивку кроватей можно выбрать: ткань, экокожа или натуральная кожа.</span></div>
+  <div><b>Изготовление от 3 дней</b><span class="muted">Столько занимает отгрузка с фабрики у многих моделей. Доставку в Астану считаем под каждый заказ.</span></div>
+  <div><b>Для дизайнеров</b><span class="muted">Партнёрская программа для дизайнеров интерьера и архитекторов.</span></div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap split">
+  <div class="ph"><img src="qc37-0.jpg" alt="Парящая кровать QC37 с подсветкой" loading="lazy"></div>
+  <div><h2>Спальня</h2><p class="muted">Кровати на каркасе из массива с мягким изголовьем. Обивку выбираете вы: ткань, экокожа или натуральная кожа. В каталоге — от низких «парящих» моделей до изголовий во всю стену.</p><a class="btn ghost" href="#cat-beds">Кровати</a></div>
+</div></div>
+
+<div class="band dark"><div class="wrap">
+  <div class="head"><div><h2>Выбор недели</h2><p class="muted" style="margin:10px 0 0">Модели, с которых удобно начать знакомство с коллекцией</p></div><div class="arrows"><button type="button" data-s="-1" aria-label="Назад">←</button><button type="button" data-s="1" aria-label="Вперёд">→</button></div></div>
+  <div class="strip" id="pickStrip"></div>
+</div></div>
+
+<div class="band"><div class="wrap split rev">
+  <div class="ph"><img src="022-0.jpg" alt="Кухонный остров 022 с раздвижным столом" loading="lazy"></div>
+  <div><h2>Столовая и кухня</h2><p class="muted">Обеденные столы из керамики и массива, круглые и раздвижные. Кухонные острова со встроенным столом: в сложенном виде — компактно, в разложенном — на большую семью.</p><div class="row"><a class="btn ghost" href="#cat-dining">Обеденные столы</a><a class="btn ghost" href="#cat-islands">Острова</a></div></div>
+</div></div>
+
+<div class="band" style="background:var(--bg2)"><div class="wrap split">
+  <div><h2>Шоурум в Астане</h2><p class="muted">Готовим шоурум, где можно посидеть на мебели, потрогать ткани, кожу и образцы камня. Оставьте номер — пригласим первыми.</p><a class="btn" href="#showroom">Записаться</a></div>
+  <div class="ph"><img src="q122-0.jpg" alt="Журнальный стол Q122 в гостиной" loading="lazy"></div>
+</div></div>
+</section>
+
+<!-- CATALOG -->
+<section class="view" id="v-catalog" hidden>
+<style>
+.crumbs{font-size:14px;color:var(--mute);margin:28px 0 16px}.crumbs a{text-decoration:none}
+.cat-top{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.chip{flex:none;min-height:40px;padding:0 16px;border:1px solid var(--line);background:none;cursor:pointer;font-size:14px;white-space:nowrap}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 28px}
+.tools input,.tools select{min-height:44px;border:1px solid var(--line);background:var(--card);padding:0 14px;font-size:16px}.tools input{flex:1 1 220px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,28px) clamp(12px,1.6vw,22px)}
+.pc{position:relative;text-decoration:none;display:block}
+.pc .im{aspect-ratio:1;background:var(--card);overflow:hidden}.pc img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.pc:hover img{transform:scale(1.04)}
+.pc .t{margin-top:12px;font-size:15px;line-height:1.35}.pc .c{font-size:13px;color:var(--mute);margin-top:4px}
+.fav{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;border:0;background:color-mix(in srgb,var(--bg) 85%,transparent);cursor:pointer;display:grid;place-items:center}
+.fav svg{width:19px;height:19px;fill:none;stroke:var(--ink);stroke-width:1.5}.fav.on svg{fill:var(--brass);stroke:var(--brass)}
+.dark .pc .c{color:#a8a398}.dark .fav svg{stroke:#171816}
+.empty{padding:60px 0;text-align:center;color:var(--mute)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="wrap">
+  <div class="crumbs"><a href="#home">Главная</a> / <span id="crCat">Каталог</span></div>
+  <div class="cat-top"><h1 id="catTitle" style="font-size:clamp(36px,5vw,60px)">Каталог</h1><span class="muted" id="catCount"></span></div>
+  <div class="chips" id="catChips"></div>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Поиск по названию или артикулу" aria-label="Поиск">
+    <select id="fColor" aria-label="Цвет и отделка"><option value="">Все цвета и отделки</option></select>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="band" style="padding-bottom:40px"><p class="muted small" style="max-width:70ch">Фото и характеристики — из каталогов фабрик-партнёров 2026 года. Цены рассчитываются под конкретный размер и отделку, поэтому на сайте их нет: напишите нам в WhatsApp, и менеджер пришлёт расчёт.</p></div>
+</div>
+</section>
+
+<!-- PRODUCT -->
+<section class="view" id="v-product" hidden>
+<style>
+.pd{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start;padding-bottom:64px}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:var(--card);scrollbar-width:none}
+.gal img{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:1;object-fit:contain;background:var(--card)}
+.thumbs{display:flex;gap:10px;margin-top:10px}.thumbs button{width:76px;height:76px;padding:0;border:1px solid var(--line);background:var(--card);cursor:pointer}.thumbs button.on{border-color:var(--ink)}.thumbs img{width:100%;height:100%;object-fit:cover}
+.side{position:sticky;top:96px}
+.code{font-size:13px;color:var(--mute);letter-spacing:.04em}
+.side h1{font-size:clamp(32px,3.6vw,46px);margin:8px 0 14px}
+.opt{border-top:1px solid var(--line);padding:18px 0}.opt h4{margin:0 0 12px;font-size:14px;font-weight:500;display:flex;justify-content:space-between;gap:10px}.opt h4 span{color:var(--mute);font-weight:400;text-align:right}
+.opts{display:flex;flex-wrap:wrap;gap:8px}.opts button{min-height:42px;padding:0 14px;border:1px solid var(--line);background:none;cursor:pointer;font-size:14px}.opts button.on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.price{border-top:1px solid var(--line);padding:20px 0 16px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}.price b{font-family:var(--serif);font-size:30px;font-weight:400}
+.cta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
+.facts{margin:24px 0 0;padding:0;list-style:none;font-size:14px}.facts li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}.facts li span:last-child{text-align:right}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:16px 0;font-weight:500;list-style:none;display:flex;justify-content:space-between}summary:after{content:"+"}details[open] summary:after{content:"−"}details>div{padding:0 0 18px;font-size:15px;color:var(--mute)}
+.spec{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 20px}.spec b{font-weight:500;color:var(--ink)}
+@media(max-width:860px){.pd{grid-template-columns:minmax(0,1fr)}.side{position:static}}
+</style>
+<div class="wrap">
+  <div class="crumbs" id="pCrumbs"></div>
+  <div class="pd">
+    <div><div class="gal" id="gal" tabindex="0" aria-label="Фотографии товара"></div><div class="thumbs" id="thumbs"></div></div>
+    <div class="side" id="pSide"></div>
+  </div>
+  <div class="band" style="padding-top:0"><h2 style="margin-bottom:28px">Ещё в этой категории</h2><div class="grid" id="similar"></div></div>
+</div>
+</section>
+
+<!-- SHOWROOM -->
+<section class="view" id="v-showroom" hidden>
+<style>
+.page-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:60vh}
+.page-hero .ph{aspect-ratio:auto;min-height:360px}.page-hero .tx{padding:clamp(32px,6vw,90px) max(4vw,16px);display:flex;flex-direction:column;justify-content:center;gap:18px;background:var(--bg2)}
+.form{display:grid;gap:14px;max-width:520px}.form label{display:grid;gap:6px;font-size:14px}.form input,.form textarea,.form select{min-height:48px;border:1px solid var(--line);background:var(--card);padding:10px 14px;font-size:16px}
+.note{font-size:13px;color:var(--mute)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.steps b{display:block;font-family:var(--serif);font-size:24px;font-weight:400;margin-bottom:8px}
+@media(max-width:860px){.page-hero{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="page-hero">
+  <div class="ph"><img src="qc01-0.jpg" alt="Кровать QC01 в интерьере спальни"></div>
+  <div class="tx"><span class="muted small">Астана · открытие готовится</span><h1 style="font-size:clamp(38px,5vw,64px)">Шоурум SILKWAY HOME</h1><p class="muted" style="max-width:42ch;margin:0">Пространство, где мебель можно увидеть вживую: кровати, столы, образцы тканей, кожи и керамики. Адрес и дату открытия сообщим тем, кто оставит номер.</p></div>
+</div>
+<div class="band"><div class="wrap split" style="align-items:start">
+  <div><h2>Что будет в шоуруме</h2>
+    <div class="steps" style="margin-top:28px;grid-template-columns:minmax(0,1fr)">
+      <div><b>Мебель в интерьере</b><span class="muted">Ключевые модели из каталога — в собранных зонах спальни, гостиной и столовой.</span></div>
+      <div><b>Образцы отделок</b><span class="muted">Ткани, экокожа, натуральная кожа, шпон и керамика — всё, из чего собирается ваш вариант.</span></div>
+      <div><b>Встреча с менеджером</b><span class="muted">Подберём размеры под планировку и посчитаем заказ с доставкой.</span></div>
+    </div></div>
+  <form class="form" id="fShow"><h3>Узнать об открытии первыми</h3>
+    <label>Имя<input name="name" required autocomplete="name"></label>
+    <label>Телефон<input name="phone" type="tel" required autocomplete="tel" placeholder="+7"></label>
+    <label>Что ищете<select name="want"><option>Спальня</option><option>Столовая и кухня</option><option>Гостиная</option><option>Кабинет</option><option>Обставить всю квартиру</option></select></label>
+    <button class="btn" type="submit">Подготовить сообщение</button>
+    <a class="btn ghost go" hidden target="_blank" rel="noopener" href="#">Открыть WhatsApp с сообщением</a>
+    <p class="note">Откроется WhatsApp с готовым сообщением — останется нажать «Отправить».</p>
+  </form>
+</div></div>
+</section>
+
+<!-- DESIGNERS -->
+<section class="view" id="v-designers" hidden>
+<div class="page-hero">
+  <div class="tx"><span class="muted small">Партнёрская программа</span><h1 style="font-size:clamp(38px,5vw,64px)">Дизайнерам и архитекторам</h1><p class="muted" style="max-width:44ch;margin:0">Комплектуем ваши проекты мебелью с фабрик-партнёров. Ваш проект не меняем: любые замены — только с вашего согласия.</p></div>
+  <div class="ph"><img src="s302-0.jpg" alt="Письменный стол S302 в кабинете"></div>
+</div>
+<div class="band"><div class="wrap">
+  <div class="steps">
+    <div><b>Спецификация по проекту</b><span class="muted">Присылаете проект или список позиций — подбираем модели, размеры и отделки по каталогам фабрик.</span></div>
+    <div><b>Образцы и материалы</b><span class="muted">Ткани, кожа, шпон и керамика для согласования с заказчиком.</span></div>
+    <div><b>Вознаграждение по договору</b><span class="muted">Условия партнёрства фиксируем в агентском договоре. Обсудим на встрече.</span></div>
+  </div>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap split" style="align-items:start">
+  <div><h2>Познакомимся</h2><p class="muted">Расскажите о студии — пришлём каталоги фабрик и условия программы.</p></div>
+  <form class="form" id="fDes">
+    <label>Имя<input name="name" required autocomplete="name"></label>
+    <label>Студия или бюро<input name="studio"></label>
+    <label>Instagram или сайт<input name="ig" placeholder="@"></label>
+    <label>Телефон<input name="phone" type="tel" required placeholder="+7"></label>
+    <button class="btn" type="submit">Подготовить сообщение</button>
+    <a class="btn ghost go" hidden target="_blank" rel="noopener" href="#">Открыть WhatsApp с сообщением</a>
+  </form>
+</div></div>
+</section>
+
+<!-- ABOUT -->
+<section class="view" id="v-about" hidden>
+<div class="page-hero">
+  <div class="ph"><img src="f560-0.jpg" alt="Раскладной круглый стол F560"></div>
+  <div class="tx"><span class="muted small">О компании</span><h1 style="font-size:clamp(38px,5vw,64px)">SILKWAY HOME</h1><p class="muted" style="max-width:44ch;margin:0">Мебельное направление SILKWAY — казахстанско-китайской команды, которая делает дизайн и ремонт премиальных интерьеров. Мы работаем напрямую с фабриками-партнёрами в Китае и привозим их мебель в Казахстан, начиная с Астаны.</p></div>
+</div>
+<div class="band"><div class="wrap split">
+  <div><h2>Происхождение не скрываем</h2><p class="muted">Каждая модель на сайте — с артикулом фабрики, размерами и материалами из каталога производителя. Качество показываем вживую: в шоуруме, на образцах и в договоре со сроками.</p><a class="btn ghost" href="https://noordiliyah.github.io/silkway-interiors/" target="_blank" rel="noopener">SILKWAY Interiors — дизайн и ремонт</a></div>
+  <div class="ph"><img src="q128-0.jpg" alt="Журнальный стол Q128" loading="lazy"></div>
+</div></div>
+</section>
+
+<!-- CONTACTS -->
+<section class="view" id="v-contacts" hidden>
+<style>.ct{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;border-top:1px solid var(--line);padding-top:32px;margin-top:32px}.ct b{display:block;font-family:var(--serif);font-weight:400;font-size:28px;margin:6px 0}@media(max-width:760px){.ct{grid-template-columns:minmax(0,1fr)}}</style>
+<div class="band"><div class="wrap">
+  <h1 style="font-size:clamp(38px,5vw,64px)">Контакты</h1>
+  <div class="ct">
+    <div><span class="muted small">WhatsApp</span><b>+7 700 776 01 01</b><a class="btn" id="waC" href="#" target="_blank" rel="noopener">Написать</a></div>
+    <div><span class="muted small">Instagram</span><b>@silkway.home</b><a class="btn ghost" href="https://www.instagram.com/silkway.home" target="_blank" rel="noopener">Открыть профиль</a></div>
+    <div><span class="muted small">Шоурум</span><b>Астана</b><span class="muted">Адрес сообщим при открытии. <a href="#showroom">Записаться</a></span></div>
+  </div>
+</div></div>
+</section>
+
+<!-- SELECTION -->
+<section class="view" id="v-selection" hidden>
+<div class="band"><div class="wrap">
+  <div class="cat-top"><h1 style="font-size:clamp(36px,5vw,60px)">Избранное</h1><a class="btn" id="selSend" href="#" target="_blank" rel="noopener">Отправить подборку в WhatsApp</a></div>
+  <p class="muted" style="margin:0 0 28px">Сохраняйте модели сердечком — менеджер посчитает всю подборку разом.</p>
+  <div class="grid" id="selGrid"></div>
+</div></div>
+</section>
+</main>
+
+<style>
+.ft{border-top:1px solid var(--line);padding:56px 0 32px;margin-top:0}
+.ft .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.ft h4{font-size:14px;font-weight:500;margin:0 0 12px}.ft a{display:block;text-decoration:none;color:var(--mute);padding:4px 0;font-size:15px}.ft a:hover{color:var(--ink)}
+.ft .cp{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px;font-size:13px;color:var(--mute);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){.ft .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.ft .wrap>div:first-child{grid-column:1/-1}}
+</style>
+<footer class="ft"><div class="wrap">
+  <div><a class="logo" href="#home" style="padding:0"><span class="mk"></span><span class="wm"><i></i><b>HOME</b></span></a><p class="muted small" style="max-width:34ch">Премиальная мебель с фабрик-партнёров. Астана, Казахстан.</p></div>
+  <div><h4>Каталог</h4><a href="#cat-beds">Кровати</a><a href="#cat-dining">Обеденные столы</a><a href="#cat-coffee">Журнальные столы</a><a href="#cat-desks">Письменные столы</a></div>
+  <div><h4>Компания</h4><a href="#about">О нас</a><a href="#showroom">Шоурум</a><a href="#designers">Дизайнерам</a></div>
+  <div><h4>Связь</h4><a id="waF" href="#" target="_blank" rel="noopener">WhatsApp: +7 700 776 01 01</a><a href="https://www.instagram.com/silkway.home" target="_blank" rel="noopener">Instagram: @silkway.home</a></div>
+  <div class="cp"><span>© 2026 SILKWAY HOME</span><span>Демо-версия · фото из каталогов фабрик-партнёров</span></div>
+</div></footer>
+
+<script>
+{
+const WA='77007760101';
+const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let C={cats:[],items:[]},cat='',q='',col='';
+let favs=[];try{favs=JSON.parse(localStorage.getItem('swh-favs')||'[]')}catch(e){}
+const saveFav=()=>{try{localStorage.setItem('swh-favs',JSON.stringify(favs))}catch(e){};const n=$('#favN');n.textContent=favs.length;n.hidden=!favs.length};
+const catName=id=>(C.cats.find(c=>c[0]===id)||[,''])[1];
+const sz=n=>n+' '+(n%10===1&&n%100!==11?'размер':n%10>=2&&n%10<=4&&(n%100<10||n%100>=20)?'размера':'размеров');
+const heart='<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>';
+const card=p=>`<a class="pc" href="#p-${esc(p.id)}"><div class="im"><img src="${esc(p.imgs[0].t)}" alt="${esc(p.title)}" loading="lazy"></div><button type="button" class="fav${favs.includes(p.id)?' on':''}" data-fav="${esc(p.id)}" aria-label="В избранное">${heart}</button><div class="t">${esc(p.title)}</div><div class="c">${esc(p.code)} · ${sz(p.sizes.length)}</div></a>`;
+for(const id of ['waTop','waC','waF'])$('#'+id).href=wa('Здравствуйте! Пишу с сайта SILKWAY HOME.');
+
+function renderHome(){
+  $('#homeCats').innerHTML=C.cats.map(([id,n])=>{const it=C.items.filter(p=>p.cat===id);const pick={beds:'qc06',dining:'f556',islands:'021',coffee:'q123',tv:'q207',desks:'s303',chairs:'m226',benches:'m262',tea:'t919'}[id];const p=C.items.find(x=>x.id===pick)||it[0];return `<a class="cat" href="#cat-${id}"><img src="${esc(p.imgs[0].t)}" alt="" loading="lazy"><span>${esc(n)}<small>${it.length}</small></span></a>`}).join('');
+  $('#pickStrip').innerHTML=['qc37','f508','q128','s302','022','m231','qc04','f557'].map(id=>C.items.find(p=>p.id===id)).filter(Boolean).map(card).join('');
+}
+function renderCatalog(){
+  $('#catChips').innerHTML=[['','Все'],...C.cats].map(([id,n])=>`<button type="button" class="chip${id===cat?' on':''}" data-cat="${id}">${esc(n)}</button>`).join('');
+  const base=C.items.filter(p=>!cat||p.cat===cat);
+  const colors=[...new Set(base.flatMap(p=>p.colors||[]))].sort();
+  if(!colors.includes(col))col='';
+  $('#fColor').innerHTML='<option value="">Все цвета и отделки</option>'+colors.map(c=>`<option${c===col?' selected':''}>${esc(c)}</option>`).join('');
+  const qq=q.trim().toLowerCase();
+  const list=base.filter(p=>(!col||(p.colors||[]).includes(col))&&(!qq||(p.title+' '+p.code+' '+p.material).toLowerCase().includes(qq)));
+  $('#catTitle').textContent=cat?catName(cat):'Каталог';$('#crCat').textContent=cat?catName(cat):'Каталог';
+  $('#catCount').textContent=list.length+' '+(list.length%10===1&&list.length%100!==11?'модель':list.length%10>=2&&list.length%10<=4&&(list.length%100<10||list.length%100>=20)?'модели':'моделей');
+  $('#grid').innerHTML=list.length?list.map(card).join(''):'<p class="empty">Ничего не нашлось. Попробуйте другой запрос или <a href="#catalog" id="reset">сбросьте фильтры</a>.</p>';
+}
+let sel={};
+function renderProduct(id){
+  const p=C.items.find(x=>x.id===id);if(!p){location.hash='catalog';return}
+  sel={size:p.sizes[0],color:p.colors?p.colors[0]:null,uph:p.uph?p.uph[0]:null};
+  $('#pCrumbs').innerHTML=`<a href="#home">Главная</a> / <a href="#cat-${p.cat}">${esc(catName(p.cat))}</a> / ${esc(p.code)}`;
+  $('#gal').innerHTML=p.imgs.map((im,i)=>`<img src="${esc(im.f)}" alt="${esc(p.title)}, фото ${i+1}" ${i?'loading="lazy"':''}>`).join('');
+  $('#thumbs').innerHTML=p.imgs.length>1?p.imgs.map((im,i)=>`<button type="button" data-th="${i}" class="${i?'':'on'}" aria-label="Фото ${i+1}"><img src="${esc(im.t)}" alt=""></button>`).join(''):'';
+  $('#gal').scrollLeft=0;
+  const grp=(key,label,vals)=>vals&&vals.length?`<div class="opt"><h4>${label}<span id="o-${key}">${esc(sel[key])}</span></h4><div class="opts">${vals.map(v=>`<button type="button" data-o="${key}" data-v="${esc(v)}" class="${v===sel[key]?'on':''}">${esc(key==='size'?v.replace(/^Спальное место 180×200 · габарит /,'Габарит '):v)}</button>`).join('')}</div></div>`:'';
+  const spec=p.spec.length?`<div class="spec">${p.spec.map(([a,b])=>`<b>${esc(a)}</b><span>${esc(b)}</span>`).join('')}</div>`:`<div class="spec"><b>Материал</b><span>${esc(p.material)}</span></div>`;
+  $('#pSide').innerHTML=`<div class="code">Артикул ${esc(p.code)} · ${esc(catName(p.cat))}</div><h1>${esc(p.title)}</h1>
+  ${grp('size',p.cat==='beds'?'Размер':'Размер, см',p.sizes)}${grp('color','Цвет и отделка',p.colors)}${grp('uph','Обивка',p.uph)}
+  <div class="price"><span class="muted">Цена</span><b>по запросу</b></div>
+  <div class="cta"><a class="btn" id="ask" target="_blank" rel="noopener" href="#">Узнать цену в WhatsApp</a><button type="button" class="btn ghost fav-big" data-fav="${esc(p.id)}" aria-label="В избранное" style="width:52px;padding:0">${favs.includes(p.id)?'♥':'♡'}</button></div>
+  <ul class="facts"><li><span class="muted">Материал</span><span>${esc(p.material)}</span></li>
+  ${p.ship?`<li><span class="muted">Отгрузка с фабрики</span><span>${esc(p.ship)}</span></li>`:''}
+  ${p.pack?`<li><span class="muted">Мест в упаковке</span><span>${esc(p.pack)}</span></li>`:''}
+  <li><span class="muted">Доставка в Астану</span><span>рассчитаем под заказ</span></li></ul>
+  ${p.note?`<p class="muted small" style="margin:14px 0 0">${esc(p.note)}</p>`:''}
+  <details open><summary>Характеристики</summary><div>${spec}</div></details>
+  <details><summary>Как заказать</summary><div>Выберите вариант и нажмите «Узнать цену» — сообщение с артикулом и вашим выбором уйдёт менеджеру. Он пришлёт цену, срок и стоимость доставки. Нужен другой размер или отделка — напишите, уточним у фабрики.</div></details>`;
+  updAsk(p);
+  $('#similar').innerHTML=C.items.filter(x=>x.cat===p.cat&&x.id!==p.id).slice(0,4).map(card).join('');
+  document.title=p.code+' — '+p.title+' · SILKWAY HOME';
+}
+function updAsk(p){const parts=['Здравствуйте! Интересует '+p.title+', артикул '+p.code+'.','Размер: '+sel.size+'.'];if(sel.color)parts.push('Цвет: '+sel.color+'.');if(sel.uph)parts.push('Обивка: '+sel.uph+'.');parts.push('Подскажите цену и срок доставки в Астану.');$('#ask').href=wa(parts.join('\n'))}
+function renderSel(){
+  const list=favs.map(id=>C.items.find(p=>p.id===id)).filter(Boolean);
+  $('#selGrid').innerHTML=list.length?list.map(card).join(''):'<p class="empty">Пока пусто. <a href="#catalog">Перейти в каталог</a></p>';
+  $('#selSend').hidden=!list.length;
+  $('#selSend').href=wa('Здравствуйте! Посчитайте, пожалуйста, подборку с сайта SILKWAY HOME:\n'+list.map(p=>'• '+p.code+' — '+p.title).join('\n'));
+}
+function route(){
+  const h=location.hash.slice(1)||'home';let v=h;
+  if(h.startsWith('cat-')){cat=h.slice(4);v='catalog'}else if(h==='catalog'){cat=''}
+  if(h.startsWith('p-'))v='product';
+  document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!=='v-'+v);
+  if(!document.getElementById('v-'+v)){$('#v-home').hidden=false;v='home'}
+  document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('on',a.dataset.r===v||(v==='product'&&a.dataset.r==='catalog')));
+  $('#nav').classList.remove('open');$('#burger').setAttribute('aria-expanded','false');
+  if(v!=='product')document.title='SILKWAY HOME — мебель';
+  if(C.items.length){if(v==='catalog')renderCatalog();if(v==='product')renderProduct(h.slice(2));if(v==='selection')renderSel();if(v==='home')renderHome()}
+  window.scrollTo(0,0);
+}
+document.addEventListener('click',e=>{
+  const f=e.target.closest('[data-fav]');
+  if(f){e.preventDefault();e.stopPropagation();const id=f.dataset.fav;favs=favs.includes(id)?favs.filter(x=>x!==id):[...favs,id];saveFav();document.querySelectorAll(`[data-fav="${id}"]`).forEach(b=>{b.classList.toggle('on',favs.includes(id));if(b.classList.contains('fav-big'))b.textContent=favs.includes(id)?'♥':'♡'});if(!$('#v-selection').hidden)renderSel();return}
+  const c=e.target.closest('[data-cat]');if(c){location.hash=c.dataset.cat?'cat-'+c.dataset.cat:'catalog';return}
+  const o=e.target.closest('[data-o]');if(o){sel[o.dataset.o]=o.dataset.v;o.parentElement.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===o));$('#o-'+o.dataset.o).textContent=o.dataset.v;updAsk(C.items.find(x=>x.id===location.hash.slice(3)));return}
+  const t=e.target.closest('[data-th]');if(t){const i=+t.dataset.th;$('#gal').children[i].scrollIntoView({behavior:'smooth',block:'nearest',inline:'start'});return}
+  const s=e.target.closest('[data-s]');if(s){const st=$('#pickStrip');st.scrollBy({left:+s.dataset.s*st.clientWidth*.8,behavior:'smooth'});return}
+  if(e.target.id==='reset'){q='';col='';$('#q').value=''}
+});
+$('#gal').addEventListener('scroll',()=>{const g=$('#gal');const i=Math.round(g.scrollLeft/g.clientWidth);document.querySelectorAll('#thumbs button').forEach((b,k)=>b.classList.toggle('on',k===i))},{passive:true});
+$('#gal').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const g=$('#gal');g.scrollBy({left:(e.key==='ArrowRight'?1:-1)*g.clientWidth,behavior:'smooth'})}});
+$('#q').addEventListener('input',e=>{q=e.target.value;renderCatalog()});
+$('#fColor').addEventListener('change',e=>{col=e.target.value;renderCatalog()});
+$('#burger').addEventListener('click',()=>{const n=$('#nav');n.classList.toggle('open');$('#burger').setAttribute('aria-expanded',n.classList.contains('open'))});
+$('#fShow').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target);goWa(e.target,`Здравствуйте! Хочу узнать об открытии шоурума SILKWAY HOME.\nИмя: ${d.get('name')}\nТелефон: ${d.get('phone')}\nИнтересует: ${d.get('want')}`)});
+$('#fDes').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target);goWa(e.target,`Здравствуйте! Я дизайнер, интересует партнёрская программа SILKWAY HOME.\nИмя: ${d.get('name')}\nСтудия: ${d.get('studio')||'—'}\nInstagram/сайт: ${d.get('ig')||'—'}\nТелефон: ${d.get('phone')}`)});
+function goWa(f,t){const a=f.querySelector('.go');a.href=wa(t);a.hidden=false;a.focus()}
+window.addEventListener('hashchange',route);
+saveFav();route();
+fetch('catalog.json').then(r=>r.json()).then(d=>{C=d;route()}).catch(()=>{$('#homeCats').innerHTML='<p class="muted">Каталог не загрузился. Обновите страницу.</p>'});
+}
+</script>
+</body>
+</html>
